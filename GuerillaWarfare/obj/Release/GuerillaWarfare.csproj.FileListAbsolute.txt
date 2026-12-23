@@ -1,0 +1,7 @@
+C:\Users\AZLAN-ARDANA\Documents\AgesOfConflictMods\GuerillaWarfare\obj\Release\GuerillaWarfare.csproj.AssemblyReference.cache
+C:\Users\AZLAN-ARDANA\Documents\AgesOfConflictMods\GuerillaWarfare\obj\Release\GuerillaWarfare.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AZLAN-ARDANA\Documents\AgesOfConflictMods\GuerillaWarfare\obj\Release\GuerillaWarfare.AssemblyInfoInputs.cache
+C:\Users\AZLAN-ARDANA\Documents\AgesOfConflictMods\GuerillaWarfare\obj\Release\GuerillaWarfare.AssemblyInfo.cs
+C:\Users\AZLAN-ARDANA\Documents\AgesOfConflictMods\GuerillaWarfare\obj\Release\GuerillaWarfare.csproj.CoreCompileInputs.cache
+C:\Users\AZLAN-ARDANA\Documents\AgesOfConflictMods\GuerillaWarfare\bin\Release\GuerillaWarfare.dll
+C:\Users\AZLAN-ARDANA\Documents\AgesOfConflictMods\GuerillaWarfare\obj\Release\GuerillaWarfare.dll
