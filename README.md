@@ -1,4 +1,3 @@
-# Guerrila-Warfare
 # Guerilla Warfare — Ages of Conflict: World War Simulator
 
 ![Guerilla Warfare](logo.png)
